@@ -8,7 +8,7 @@ A zone only routes frames and vouches for none of them. With this guest one clie
 
 ## What is here
 
-- `observer.sgd`: `seal` writes this client's hashes and tags into its own frames, `take` checks a frame's size, ids and tag, and `close` gives a verdict on each other sender from four reports.
+- `guest/observer.sgd`: `seal` writes this client's hashes and tags into its own frames, `take` checks a frame's size, ids and tag, and `close` gives a verdict on each other sender from four reports.
 - `proof/hash.sgd` and `tests/hash_proof.gd`: the proof of which hash a SafeGDScript guest can take of a frame, and what it costs.
 
 ## Build and run
